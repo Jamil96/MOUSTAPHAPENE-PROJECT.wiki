@@ -6,5 +6,5 @@
 ![accueil](https://github.com/Jamil96/MOUSTAPHAPENE-PROJECT/blob/master/Capture2.PNG)
 # Sur la page d'accueil,lorsque qu'on défile le bouton ANNONCE on aura 
 ![accueil](https://github.com/Jamil96/MOUSTAPHAPENE-PROJECT/blob/master/Capture3.PNG)
-#Annonce
+# Annonce
 ![accueil](https://github.com/Jamil96/MOUSTAPHAPENE-PROJECT/blob/master/Capture4.PNG)
